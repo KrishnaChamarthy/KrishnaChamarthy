@@ -1,54 +1,73 @@
-<h3 align="center">
-Hi there, I'm Krishna Chamarthy 👋
-</h3>
+<h1 align="center">Hey, I’m Krishna Chamarthy 👋</h1>
 
-<h2 align="center">
-I'm a Full-Stack Web Developer and a Machine Learning Enthusiast! 💻
-</h2> 
+<p align="center">
+  🎓 M.Tech in Computer Science &amp; Engineering at <strong>IIT Kanpur</strong><br>
+  💜 Joining <strong>Stripe</strong> as a Software Engineering Intern in summer 2027
+</p>
 
-I'm a full-stack web developer and machine learning enthusiast with a passion for building efficient, scalable solutions. Here, you’ll find projects that span web development, data science, and machine learning experiments.
-<br />
-Feel free to have a look at my projects !
+<p align="center">
+  <a href="https://krishnachamarthy.netlify.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7045CA?style=for-the-badge&amp;logo=netlify&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/krishna-chamarthy-291409187/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0967B2?style=for-the-badge"></a>
+  <a href="https://codeforces.com/profile/DraGon9236"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-087D76?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white"></a>
+  <a href="https://leetcode.com/u/chamarthysr/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-B34B10?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white"></a>
+</p>
 
-### 🤝 Connect with me:
+I like getting a program to work. I *really* like finding out where the last few nanoseconds went. 🔍
 
-<a href="https://www.linkedin.com/in/krishna-chamarthy-291409187/"><img align="left" src="https://raw.githubusercontent.com/yushi1007/yushi1007/main/images/linkedin.svg" alt="Yu Shi | LinkedIn" width="21px"/></a>
+I spend most of my time writing C and C++, playing around with computer architecture, and solving problems on Codeforces. I also teach introductory computing labs at IIT Kanpur, where I get to help students track down their first C bugs.
 
-</br>
+<p align="center">
+  <img alt="C++20" src="https://img.shields.io/badge/C%2B%2B20-2459A8?style=flat-square&amp;logo=cplusplus&amp;logoColor=white">
+  <img alt="C" src="https://img.shields.io/badge/C-6055AC?style=flat-square&amp;logo=c&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-30709B?style=flat-square&amp;logo=python&amp;logoColor=FFE178">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-303643?style=flat-square&amp;logo=linux&amp;logoColor=FFD54F">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-C34027?style=flat-square&amp;logo=pytorch&amp;logoColor=white">
+  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-08796D?style=flat-square&amp;logo=apachekafka&amp;logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-126CBA?style=flat-square&amp;logo=docker&amp;logoColor=white">
+</p>
 
+## 🛠️ Things I’ve built
 
-## 💼 Technical Skills
+### ⚡ [Limit order book & matching engine](https://github.com/KrishnaChamarthy/limit-order-book)
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-	![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
- ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
- ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
- ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+How fast can you match orders on a single thread? My C++20 engine averaged **27.4 ns per operation** on an Apple M4 across a mix of adds, cancels and crosses, with **zero heap allocations after startup**.
 
-</br>
+<details>
+<summary>How I checked the numbers 🔬</summary>
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-	![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+I preallocated the order pool and used a two-level bitmap to find the best prices. Then I counted calls to `operator new` to check for allocations and ran randomized tests against a simpler `std::map` implementation to catch matching errors.
 
-</br>
+</details>
 
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### 🧠 Hiding CXL memory latency
 
+The clue was an almost idle link. PageRank ran **9.1% slower** with a mix of DRAM and CXL memory, yet only 20 of 128 link slots were busy. I used that spare bandwidth to fetch CXL data 16 cache lines ahead. In SimCXL, PageRank ended up **4.5% faster than the all-DRAM baseline**.
 
+### 🐧 Live patching on Linux
 
-## 📈 GitHub Stats 
+I taught a running key-value server new commands without restarting it or dropping a single TCP connection. On Linux x86-64, the patch took **4.35 ms**, rollback took **626 µs**, and each patched call added **6.10 ns**.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=krishnachamarthy&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+### 🎯 [Real-time conversion prediction](https://github.com/KrishnaChamarthy/DeepFM-Realtime-Conversion-Engine)
 
+I built DeepFM from scratch in PyTorch to predict whether a shopper would make a purchase. I trained it on **1 million Taobao events** and served it through Kafka at about **0.75 ms per inference**.
 
+## 🏆 Where I compete
+
+| Platform | Rank | Peak rating | Best finish |
+| --- | --- | ---: | --- |
+| [Codeforces · DraGon9236](https://codeforces.com/profile/DraGon9236) | 🔵 Expert | **1715** | 381st · Round 1124 (Div. 2) |
+| [LeetCode · chamarthysr](https://leetcode.com/u/chamarthysr/) | 🛡️ Knight | **2072** | 234th · Biweekly 185 |
+
+🎓 I placed **118th in India** in GATE CSE 2026.
+
+## 🌱 A little more about me
+
+- 🏦 At **Northern Trust**, I built a Kafka pipeline that handled 50,000 events a minute and cut end-to-end latency from 15 seconds to 2.
+- 🪐 I’ve also looked for planets in tiny dips in starlight. I wrote about it in [my exoplanet preprint](https://arxiv.org/abs/2506.17665).
+
+---
+
+<p align="center">
+  Got a favorite C++ trick or a contest problem you’re proud of solving?<br>
+  <a href="https://www.linkedin.com/in/krishna-chamarthy-291409187/"><strong>I’d love to hear about it 👋</strong></a>
+</p>
